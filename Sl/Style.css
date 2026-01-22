@@ -1,0 +1,114 @@
+body {
+  background-color: #f4f4f4;
+  font-family: Arial, sans-serif;
+}
+
+/* 🏀 Titre principal */
+h1 {
+  font-weight: bold;
+  color: #1d3557;
+}
+
+/* 🎞️ Images du carousel */
+.carousel img {
+  height: 600px;  
+  object-fit: cover;
+}
+
+/* 📝 Texte sur les images */
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 15px;
+  border-radius: 10px;
+}
+
+/* 🦶 Footer */
+footer {
+  background-color: #1d3557;
+  color: white;
+}
+
+.slogan {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #e63946;
+  letter-spacing: 1px;
+}
+
+/* 🔴 Bouton inscription fixe */
+.inscription-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1000;
+  font-weight: bold;
+}
+.inscription-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  font-weight: bold;
+  z-index: 1000;
+}
+
+.page-inscription body {
+  background-color: #f4f4f4;
+  font-family: Arial, sans-serif;
+}
+
+/* 🏀 TITRES de la page inscription */
+.page-inscription h1 {
+  color: #1d3557;
+  font-weight: bold;
+}
+
+/* 📦 CONTENEUR FORMULAIRE uniquement sur page inscription */
+.page-inscription form {
+  background-color: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* 🏷️ LABELS formulaire inscription */
+.page-inscription .form-label {
+  font-weight: bold;
+  color: #333;
+}
+
+/* ✏️ CHAMPS DE SAISIE formulaire inscription */
+.page-inscription .form-control {
+  border-radius: 10px;
+  padding: 10px;
+}
+
+/* ✨ EFFET AU CLIC formulaire inscription */
+.page-inscription .form-control:focus {
+  border-color: #e63946;
+  box-shadow: 0 0 5px rgba(230, 57, 70, 0.5);
+}
+
+/* ✅ BOUTON INSCRIPTION */
+.page-inscription button[type="submit"] {
+  background-color: #e63946;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  padding: 10px;
+}
+
+/* 🔥 EFFET HOVER BOUTON */
+.page-inscription button[type="submit"]:hover {
+  background-color: #c5303c;
+}
+
+/* 🔙 LIEN RETOUR */
+.page-inscription a {
+  color: #1d3557;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.page-inscription a:hover {
+  text-decoration: underline;
+}
